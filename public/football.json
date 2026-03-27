@@ -1,0 +1,110 @@
+[
+  {
+    "player_name": "Lionel Messi",
+    "country": "Argentina",
+    "club": "Inter Miami",
+    "position": "Forward",
+    "rating": 9.9,
+    "price": 9200,
+    "img": "https://i.ibb.co.com/PGPKGZj2/maxresdefault.jpg"
+  },
+  {
+    "player_name": "Cristiano Ronaldo",
+    "country": "Portugal",
+    "club": "Al Nassr",
+    "position": "Forward",
+    "rating": 9.8,
+    "price": 1100,
+    "img": "https://i.ibb.co.com/V0509Nhj/cristiano-ronaldo-of-portugal-celebrates-after-scoring-a.avif"
+  },
+  {
+    "player_name": "Kylian Mbappe",
+    "country": "France",
+    "club": "PSG",
+    "position": "Forward",
+    "rating": 9.7,
+    "price": 1800,
+    "img": "https://i.ibb.co.com/tpMVQtY9/ammmimages.jpg"
+  },
+  {
+    "player_name": "Erling Haaland",
+    "country": "Norway",
+    "club": "Manchester City",
+    "position": "Striker",
+    "rating": 9.7,
+    "price": 1700,
+    "img":"https://i.ibb.co.com/s9446Fbq/licensed-image.webp" 
+  },
+  {
+    "player_name": "Kevin De Bruyne",
+    "country": "Belgium",
+    "club": "Manchester City",
+    "position": "Midfielder",
+    "rating": 9.6,
+    "price": 9000,
+    "img": "https://i.ibb.co.com/gbsLpN97/janinaimages.jpg"
+  },
+  {
+    "player_name": "Neymar Jr",
+    "country": "Brazil",
+    "club": "Al Hilal",
+    "position": "Forward",
+    "rating": 9.6,
+    "price": 1000,
+    "img": "https://i.ibb.co.com/hJqD7hZs/88904290-d416-11f0-81ee-c91af15cf840.jpg"
+  },
+  {
+    "player_name": "Luka Modric",
+    "country": "Croatia",
+    "club": "Real Madrid",
+    "position": "Midfielder",
+    "rating": 9.4,
+    "price": 5000,
+    "img":"https://i.ibb.co.com/whxzJHqz/lokaimages.jpg"
+  },
+  {
+    "player_name": "Mohamed Salah",
+    "country": "Egypt",
+    "club": "Liverpool",
+    "position": "Forward",
+    "rating": 9.5,
+    "price": 9500,
+    "img":"https://i.ibb.co.com/r2jDzzqS/dddimages.jpg"
+  },
+  {
+    "player_name": "Vinicius Jr",
+    "country": "Brazil",
+    "club": "Real Madrid",
+    "position": "Winger",
+    "rating": 9.5,
+    "price": 1500,
+    "img": "https://i.ibb.co.com/3yrQkzKx/vvvvvvimages.jpg"
+  },
+  {
+    "player_name": "Jude Bellingham",
+    "country": "England",
+    "club": "Real Madrid",
+    "position": "Midfielder",
+    "rating": 9.6,
+    "price": 1600,
+    "img": "https://i.ibb.co.com/nMW1mm5m/lllllimages.jpg"
+  },
+  {
+    "player_name": "Harry Kane",
+    "country": "England",
+    "club": "Bayern Munich",
+    "position": "Striker",
+    "rating": 9.5,
+    "price": 1000,
+    "img": "https://i.ibb.co.com/wr4rDx98/aaaaimages.jpg"
+  },
+  {
+    "player_name": "Robert Lewandowski",
+    "country": "Poland",
+    "club": "Barcelona",
+    "position": "Striker",
+    "rating": 9.4,
+    "price": 8000,
+    "img": "https://i.ibb.co.com/ZRyMzMTS/lastimages.jpg"
+  }
+]
